@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyuel Berhan — Student Portfolio</title>
+  <meta name="description" content="My Web Technologies class portfolio showcasing everything I have learned.">
+  <!-- Separate Stylesheet linking -->
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <nav class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-letter">E</span>
+        <span class="logo-text">Eyuel Berhan</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#showcase">CSS Techniques</a></li>
+        <li><a href="#transforms">Transforms</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="home" class="hero-section">
+    <h1 class="main-title">Eyuel Berhan Portfolio</h1>
+    <p class="welcome-tag">Welcome to my Portfolio</p>
+
+    <!-- BITS College reference, Major and Status -->
+    <div class="status-box">
+      <p><strong>Bits College Student</strong></p>
+      <p>MAJOR : ITS</p>
+      <p>STATUS : 2nd Year 2nd Semester</p>
+      <p>GRADUATING : 2028</p>
+    </div>
+
+    <div class="scroll-btn">
+      <a href="#about">Scroll Down</a>
+    </div>
+  </main>
+
+  <!-- About Me Section -->
+  <section id="about" class="about-section">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <p class="about-text">
+        Hello, I am Eyuel Berhan, an Information Technology (ITS) student showing what I've learned in my web technology
+        class at BITS College. This portfolio contains simple CSS layouts, lists, box structures, and transform models
+        that I built to practice web design basics.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section (utilizes Custom List Bullets style) -->
+  <section id="skills" class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>Technical Skills</h3>
+        <ul class="skill-list-bullets">
+          <li>HTML5 (Structured Content)</li>
+          <li>CSS3 (Web Styling)</li>
+          <li>Cisco Packet Tracer (Networking)</li>
+          <li>PostgreSQL (Database Management)</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Programming</h3>
+        <ul class="skill-list-custom">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CSS Techniques Showcase Section -->
+  <section id="showcase" class="techniques-showcase">
+    <h2>CSS Techniques Showcase</h2>
+    <p class="intro-description">This section demonstrates the core concepts of CSS layout and design rules that were
+      taught in our course.</p>
+
+    <div class="techniques-grid">
+      <!-- Box Model Demo -->
+      <div class="tech-box">
+        <h3>1. Box Model</h3>
+        <p>An layout showing margins (space outside border), borders, padding (space inside border), and sizing width.
+        </p>
+        <div class="box-model-demo">
+          <p class="box-label">Standard Content Box</p>
+        </div>
+      </div>
+
+      <!-- Link States Demo -->
+      <div class="tech-box">
+        <h3>2. Link Pseudo-Classes</h3>
+        <p>Links changing style depending on hover, clicked or visited states.</p>
+        <div class="link-state-demo">
+          <a href="https://wikipedia.org" class="demo-link" target="_blank">Click this link</a>
+        </div>
+      </div>
+
+      <!-- List Styling Demo -->
+      <div class="tech-box">
+        <h3>3. Custom List Types</h3>
+        <p>Demonstrating lists without markers (none) versus lists with square bullets.</p>
+        <ul class="list-style-none">
+          <li>ITS Class Project</li>
+          <li>Year: 2026</li>
+          <li>Web-Technologies</li>
+        </ul>
+        <ul class="list-style-square">
+          <li>Square Bullet One</li>
+          <li>Square Bullet Two</li>
+        </ul>
+      </div>
+
+      <!-- Pseudo-Elements Demo -->
+      <div class="tech-box">
+        <h3>4. CSS Pseudo-Elements</h3>
+        <p>Examples using ::selection highlights, and ::after emojis on lists.</p>
+        <p class="pseudo-text-firstline">Highlight or select this paragraph. Notice the selection color changes to lime
+          on a black background!</p>
+
+        <ul class="fruit-emoji-list">
+          <li id="apple-item">apple</li>
+          <li id="orange-item">orange</li>
+          <li id="banana-item">banana</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transforms Showcase (All transformation properties) -->
+  <section id="transforms" class="transform-section">
+    <h2>CSS Transform Showcase</h2>
+    <p class="intro-description">Hover over each card below to see different CSS transform actions applied in real-time.
+    </p>
+
+    <div class="transform-grid">
+      <!-- translate() -->
+      <div class="transform-card card-translate">
+        <h3>translate()</h3>
+        <p>Lifts up smoothly via translateY on hover. Great for interactive cards.</p>
+      </div>
+
+      <!-- rotate() -->
+      <div class="transform-card card-rotate">
+        <h3>rotate()</h3>
+        <p>Tilts slightly on hover. Ideal for badges, playful elements, or settings gears.</p>
+      </div>
+
+      <!-- scale() -->
+      <div class="transform-card card-scale">
+        <h3>scale()</h3>
+        <p>Enlarges slightly to demand attention on hover. The product card standard.</p>
+      </div>
+
+      <!-- skewX() -->
+      <div class="transform-card card-skew-x">
+        <h3>skewX()</h3>
+        <p>Shears the element horizontally on hover for a dynamic, stylized look.</p>
+      </div>
+
+      <!-- skewY() -->
+      <div class="transform-card card-skew-y">
+        <h3>skewY()</h3>
+        <p>Shears the element vertically to align with edgy, asymmetrical layout grids.</p>
+      </div>
+
+      <!-- matrix() -->
+      <div class="transform-card card-matrix">
+        <h3>matrix()</h3>
+        <p>Combines multiple transformations (scale and skew) into a single rule.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Eyuel Berhan &mdash; Bits College Web Technologies Classwork Portfolio</p>
+  </footer>
+
+</body>
+
+</html>
